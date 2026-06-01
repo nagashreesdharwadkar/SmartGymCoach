@@ -1,4 +1,4 @@
-# 🏋️ SmartGym Coach - AI Virtual Fitness Trainer
+# 🏋️ 	SmartGym Coach | AI-Powered Virtual Fitness Coach 
 
 ## About the Project
 
