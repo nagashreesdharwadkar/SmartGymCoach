@@ -27,4 +27,4 @@ Python, Streamlit, OpenCV, MediaPipe Pose Landmarker, NumPy, SQLite, streamlit-w
 
 🔗 Deployment Link: Coming Soon
 
-Deployment, testing, and performance optimization are in progress. The live demo link will be updated here within the next 20 days.
+Deployment, testing, and performance optimization are in progress. The live demo link will be updated here soon.
